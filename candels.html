@@ -13,12 +13,12 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="candels.html">Candels</a></li>
             <li><a href="candels.html">Contact</a></li>
-
+            <li>  <button class="open-cart" onclick="toggleCart()">
+    🛒 Cart (<span id="cart-count">0</span>)
+</button></li>
 
         </ol>
-        <button class="open-cart" onclick="toggleCart()">
-    🛒 Cart (<span id="cart-count">0</span>)
-</button>
+      
     </header>
     <br><br><br><br>
     <div id="shopping-cart" class="shopping-cart">
@@ -34,8 +34,8 @@
     <div class="candel">
         <img src="purple candle.jpeg" width="250px" height="250px">
         <h2>Purple Candel</h2>
-        <h3>Price: </h3>
-                <button class="cart" onclick="addToCart('Purple Candle', 5)">
+        <h3>Price:5$</h3>
+     <button class="cart" onclick="addToCart('Purple Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
 </button>
@@ -43,7 +43,7 @@
     <div class="candel">
         <img src="pink candle.jpeg" width="250px" height="250px">
         <h2>Pink Candel</h2>
-        <h3>Price: </h3>
+        <h3>Price:5$ </h3>
       <button class="cart" onclick="addToCart('Pink Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
@@ -52,7 +52,7 @@
     <div class="candel">
         <img src="love candles.jpeg" width="250px" height="250px">
         <h2>Love Candel</h2>
-        <h3>Price: </h3>
+        <h3>Price:5$ </h3>
         <button class="cart" onclick="addToCart('Love Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
@@ -62,7 +62,7 @@
     <div class="candel">
         <img src="palestine.jpeg" width="250px" height="250px">
         <h2>Palistine Candel</h2>
-        <h3>Price: </h3><button class="cart" onclick="addToCart('Palestine Candle', 5)">
+        <h3>Price:5$ </h3><button class="cart" onclick="addToCart('Palestine Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
 </button>
@@ -71,7 +71,7 @@
     <div class="candel">
         <img src="caramel.jpeg" width="250px" height="250px">
         <h2>Caramel Candel</h2>
-        <h3>Price: </h3><button class="cart" onclick="addToCart('Caramel Candle', 5)">
+        <h3>Price:5$ </h3><button class="cart" onclick="addToCart('Caramel Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
 </button>
@@ -80,7 +80,7 @@
     <div class="candel">
         <img src="white.jpeg" width="250px" height="250px">
         <h2>Purple Candel</h2>
-        <h3>Price: </h3><button class="cart" onclick="addToCart('Purple Candle', 5)">
+        <h3>Price:5$ </h3><button class="cart" onclick="addToCart('Purple Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
 </button>
@@ -89,7 +89,7 @@
      <div class="candel">
         <img src="orange.jpeg" width="250px" height="250px">
         <h2>Orange Candel</h2>
-        <h3>Price: </h3>
+        <h3>Price:5$ </h3>
        <button class="cart" onclick="addToCart('Orange Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
@@ -99,7 +99,7 @@
      <div class="candel">
         <img src="purple1 candle.jpeg" width="250px" height="250px">
         <h2>Purple Candel</h2>
-        <h3>Price: </h3>
+        <h3>Price:5$ </h3>
       <button class="cart" onclick="addToCart('Purple Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
@@ -109,7 +109,7 @@
      <div class="candel">
         <img src="red.jpeg" width="250px" height="250px">
         <h2>Red Candel</h2>
-        <h3>Price: </h3>
+        <h3>Price:5$ </h3>
       <button class="cart" onclick="addToCart('Red Candle', 5)">
     Add to cart
     <img src="cart.svg" width="15" height="15">
@@ -150,17 +150,15 @@
 gap: 50px;
  }
     
-    .candel{
-        display: inline-block;
-        box-shadow: 0 8px 32px rgba(0,0,0,0.2);
-        align-items: center;
-text-align: center;
-color: #6B5040; 
-padding: 5px;
-justify-items: center;
-border-radius: 10px;
-transition: 0.23s;
-   }
+  .candel {
+    width: 260px;
+    padding: 5px;
+    text-align: center;
+    color: #6B5040;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    transition: 0.23s;
+}
    .candel:hover{
     transform: translateY(-10px);
    }
