@@ -13,12 +13,11 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="candels.html">Candels</a></li>
             <li><a href="candels.html">Contact</a></li>
-            <li>  <button class="open-cart" onclick="toggleCart()">
-    🛒 Cart (<span id="cart-count">0</span>)
-</button></li>
-
         </ol>
-      
+        <div class="cart1">
+         <button class="open-cart" onclick="toggleCart()">
+    🛒 Cart (<span id="cart-count">0</span>)</div>
+</button>
     </header>
     <br><br><br><br>
     <div id="shopping-cart" class="shopping-cart">
@@ -129,7 +128,8 @@
         img{
             border-radius: 10px;
         }
-     
+     .cart1{
+         justify-content="end";}
             .cart {
                 display: flex;
     width: 220px;
